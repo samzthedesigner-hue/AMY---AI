@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AMY</string>
+    <string name="app_version">4.9.4</string>
+    <string name="amy_boot_msg">AMY is ready.</string>
+    <string name="amy_unlocked_msg">AMY unlocked.</string>
+    <string name="voicelock_fail">Voice verification failed.</string>
+    <string name="amy_guardian_armed">Guardian armed.</string>
+    <string name="amy_guardian_disarmed">Guardian disarmed.</string>
+    <string name="amy_shutdown_msg">AMY is shutting down.</string>
+    <string name="amy_who_are_you">I am AMY, version %1$s.</string>
+    <string name="media_playing">Playing.</string>
+    <string name="media_paused">Paused.</string>
+    <string name="media_cinema_full">Cinema mode: full.</string>
+    <string name="media_cinema_medium">Cinema mode: medium.</string>
+    <string name="media_cinema_small">Cinema mode: small.</string>
+    <string name="download_deleted">Download deleted.</string>
+    <string name="restore_success">Backup restored.</string>
+    <string name="restore_failed">Backup restore failed.</string>
+    <string name="export_chat_done">Chat export complete.</string>
+    <string name="time_current">Current time: %1$s</string>
+    <string name="date_current">Current date: %1$s</string>
+    <string name="alarm_set">Alarm set for %1$s.</string>
+</resources>
