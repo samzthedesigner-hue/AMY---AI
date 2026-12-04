@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Amy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#00D9FF</item>
+        <item name="colorPrimary">#00A6C7</item>
+        <item name="colorPrimaryVariant">#006B80</item>
+        <item name="colorSecondary">#00D9FF</item>
+    </style>
+</resources>
