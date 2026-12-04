@@ -7,7 +7,6 @@
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
     <application
-        android:name="com.amy.assistant.AmyApplication"
         android:allowBackup="false"
         android:label="AMY"
         android:theme="@style/Theme.Amy">
